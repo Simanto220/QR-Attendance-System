@@ -1,0 +1,11 @@
+# SQLite database (auto-created by db.php)
+attendance.db
+*.db-journal
+*.db-wal
+*.db-shm
+
+# Editor & OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
